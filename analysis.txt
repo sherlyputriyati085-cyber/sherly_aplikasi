@@ -1,0 +1,29 @@
+Analyzing apk_gravity...                                        
+
+   info - Statements in an if should be enclosed in a block - lib\main.dart:147:9 - curly_braces_in_flow_control_structures
+  error - The named parameter 'options' isn't defined - lib\main.dart:151:9 - undefined_named_parameter
+  error - The name 'AuthenticationOptions' isn't a class - lib\main.dart:151:24 - creation_with_non_type
+  error - The function 'StateNotifierProvider' isn't defined - lib\main.dart:164:23 - undefined_function
+  error - Classes can only extend other classes - lib\main.dart:168:29 - extends_non_class
+  error - Too many positional arguments: 0 expected, but 1 found - lib\main.dart:169:27 - extra_positional_arguments
+  error - Undefined name 'state' - lib\main.dart:174:5 - undefined_identifier
+  error - The function 'StateProvider' isn't defined - lib\main.dart:193:29 - undefined_function
+  error - The function 'StateProvider' isn't defined - lib\main.dart:194:34 - undefined_function
+  error - The function 'StateProvider' isn't defined - lib\main.dart:210:28 - undefined_function
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:324:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:399:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:430:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:458:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:546:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:549:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:553:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:579:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:589:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:603:49 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:648:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:649:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:650:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:651:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:652:24 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:653:23 - deprecated_member_use
+
